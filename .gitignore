@@ -1,0 +1,11 @@
+###########################
+###### IDE excludes #######
+.idea/
+
+###########################
+##### Python excludes #####
+*.py[co]
+**/__pycache__/
+**/*.egg-info
+.venv/
+.mypy_cache/
